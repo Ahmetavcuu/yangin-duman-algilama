@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+ciktilar/
+kayitlar/
+
+.vscode/
+
+*.mp4
+*.avi
+*.mov
